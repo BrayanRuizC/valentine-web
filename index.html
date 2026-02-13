@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Para Ti 💌</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+
+  <div class="intro-screen" id="intro">
+    <h1>💖 Tengo algo importante para ti 💖</h1>
+    <button id="startBtn">Abrir</button>
+  </div>
+
+  <div class="letter-container hidden" id="letterContainer">
+    <div class="letter" id="letter">
+      <div class="letter-front">💌</div>
+      <div class="letter-content">
+        <h2 id="questionText"></h2>
+        <div class="buttons">
+          <button id="yesBtn">💍 SÍ</button>
+          <button id="noBtn">NO 😢</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="final-screen hidden" id="finalScreen">
+    <h1>💘 Sabía que dirías que sí 💘</h1>
+    <p id="finalMessage"></p>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <audio id="music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6b6e98c5f6.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Scripts al final para asegurar que HTML esté cargado -->
+  <script src="script.js"></script>
+</body>
+</html>
